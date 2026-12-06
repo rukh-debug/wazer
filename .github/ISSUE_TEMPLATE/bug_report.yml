@@ -10,7 +10,7 @@ body:
 
         Before creating a new bug report, please keep the following in mind:
 
-        - **Do not submit a duplicate bug report**: Search for existing bug reports [here](https://github.com/Forsigh/waze-patches/issues?q=label%3Abug).
+        - **Do not submit a duplicate bug report**: Search for existing bug reports [here](https://github.com/rukh-debug/wazer/issues?q=label%3Abug).
   - type: textarea
     attributes:
       label: Bug description

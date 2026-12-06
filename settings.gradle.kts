@@ -1,4 +1,4 @@
-rootProject.name = "waze-patches"
+rootProject.name = "wazer"
 
 pluginManagement {
     repositories {

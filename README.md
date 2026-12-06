@@ -1,14 +1,14 @@
-# 🧩 Forsigh Waze Patches
+# 🧩 Wazer
 
-Morphe patches for **Waze** (`com.waze`).
+Morphe patches for **Waze** (`com.waze`), forked from [Forsigh/waze-patches](https://github.com/Forsigh/waze-patches).
 
 ## ➕ Add to Morphe
 
 **One tap** (open on the phone that runs Morphe Manager):
-[**Add to Morphe**](https://morphe.software/add-source?github=Forsigh/waze-patches)
+[**Add to Morphe**](https://morphe.software/add-source?github=rukh-debug/wazer)
 
 **Manually:** Morphe Manager → patch sources **+** → **Remote** → paste
-`https://github.com/Forsigh/waze-patches`
+`https://github.com/rukh-debug/wazer`
 
 Uninstall the Play Store version of Waze first. The patched build is signed with a different key.
 For Android Auto visibility, install with Morphe Manager's **Install as Play Store** option (or
@@ -29,7 +29,7 @@ is skipped on the other, so nothing is ever applied twice.
 ## 🩹 Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v0.30.74](https://github.com/Forsigh/waze-patches/releases/tag/v0.30.74)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
+> **[v0.30.74](https://github.com/rukh-debug/wazer/releases/tag/v0.30.74)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
 <details open>
 <summary>📦 Waze&nbsp;&nbsp;•&nbsp;&nbsp;39 patches</summary>
 <br>
@@ -96,6 +96,7 @@ is skipped on the other, so nothing is ever applied twice.
 
 ## 🙏 Credits
 
+- **Upstream Waze patches**: forked from [Forsigh/waze-patches](https://github.com/Forsigh/waze-patches) (GPLv3).
 - **Morphe YouTube Music as a Waze audio partner**: ported from [Loupric/morphe-waze-music-patch](https://github.com/Loupric/morphe-waze-music-patch) (GPLv3), extended here to force Waze's audio-extension switches, so the partner does not depend on Waze's server flags.
 - **Unlock driver moods** and the resource refresh: ported from [aaayd/waze-custom-patches](https://github.com/aaayd/waze-custom-patches) (GPLv3).
 - **Disable Play Store updates**: adapted from [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) (GPLv3).
@@ -103,8 +104,8 @@ is skipped on the other, so nothing is ever applied twice.
 
 More detail in [CREDITS.md](CREDITS.md).
 
-## Support
+## Support Upstream
 
-Like my work?
+Like Forsigh's original work?
 
 <a href="https://buymeacoffee.com/forsigh"><img src="store/buy-me-a-coffee.png" alt="Buy me a coffee" width="200"></a>

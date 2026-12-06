@@ -1,7 +1,10 @@
 # Credits
 
-This bundle is GPLv3 (see LICENSE). Some rows port work from other Morphe patch projects; their
-authors' credits live here and in the per-file headers. Thank you to all of them.
+This bundle is GPLv3 (see LICENSE). It is forked from [Forsigh/waze-patches](https://github.com/Forsigh/waze-patches). Some rows also port work from other Morphe patch projects; their authors' credits live here and in the per-file headers. Thank you to all of them.
+
+## Forsigh: waze-patches (upstream)
+- Repository: https://github.com/Forsigh/waze-patches (GPLv3)
+- Upstream source of this Wazer fork.
 
 ## Loupric: Morphe Waze music patch
 - Repository: https://github.com/Loupric/morphe-waze-music-patch (GPLv3), release v1.0.2, commit e9de88d0e579c19e8b71ee37f287eac6e48f5979
