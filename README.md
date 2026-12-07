@@ -29,9 +29,9 @@ is skipped on the other, so nothing is ever applied twice.
 ## 🩹 Patches
 
 <!-- PATCHES_START EXPANDED -->
-> **[v0.30.74](https://github.com/rukh-debug/wazer/releases/tag/v0.30.74)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;39 patches total
+> **[v0.30.75](https://github.com/rukh-debug/wazer/releases/tag/v0.30.75)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;40 patches total
 <details open>
-<summary>📦 Waze&nbsp;&nbsp;•&nbsp;&nbsp;39 patches</summary>
+<summary>📦 Waze&nbsp;&nbsp;•&nbsp;&nbsp;40 patches</summary>
 <br>
 
 **🎯 Supported versions:**
@@ -70,6 +70,7 @@ is skipped on the other, so nothing is ever applied twice.
 | **Remove telemetry** | Stops crash reports, usage analytics and performance data leaving the app. Traffic reporting and alerts keep working. |  |
 | **Rename app** | Stock name by default. Type your own to replace what the launcher shows. The package stays com.waze. | • App name |
 | **Resume drive prompt** | Stops Waze asking to resume the last trip. | • When Waze offers to resume the last trip |
+| **Save current spot on Android Auto** | Adds a one-tap star button on the Android Auto map to bookmark your current location and street address straight into Waze Saved Places while driving. | • Bookmark name prefix<br>• If all 4 map slots are used |
 | **Show FPS counter** | Shows the frame-rate counter. |  |
 | **Skip sign-in** | Starts as a guest, straight to the map. |  |
 | **Smoother Android Auto map** | Smooths map movement on Android Auto. |  |
