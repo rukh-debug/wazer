@@ -128,3 +128,7 @@ node_modules/
 # Ignore IDEA files
 .idea/
 local.properties
+
+# Local Android Auto DHU launcher scripts
+launch-dhu-corolla.ps1
+launch-dhu-corolla.bat

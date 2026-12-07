@@ -1386,6 +1386,56 @@
       ]
     },
     {
+      "name": "Save current spot on Android Auto",
+      "description": "Adds a one-tap star button on the Android Auto map to bookmark your current location and street address straight into Waze Saved Places while driving.",
+      "default": false,
+      "category": "Android Auto",
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.waze",
+          "name": "Waze",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#33CCFF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.29.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "prefix",
+          "title": "Bookmark name prefix",
+          "description": "Text prepended to saved spot names (e.g. '★ 123 Main St (14:25)'). Leave empty for none.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "★ ",
+          "values": null
+        },
+        {
+          "key": "whenFull",
+          "title": "If all 4 map slots are used",
+          "description": "Android Auto allows at most 4 map buttons. Normally Waze uses 3 (Pan, Zoom, Report) so the star fits free. Pick what to do if Waze's 4th mic button is also active.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "replace_search",
+          "values": {
+            "Replace Search Mate (recommended)": "replace_search",
+            "Replace Zoom toggle": "replace_zoom",
+            "Hide when 4 buttons are shown": "skip"
+          }
+        }
+      ]
+    },
+    {
       "name": "Show FPS counter",
       "description": "Shows the frame-rate counter.",
       "default": false,
