@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.30.75] (2026-12-07)
+
+**One-tap Save Current Spot (★) button on Android Auto.**
+
+- **New patch: `Save current spot on Android Auto`** (`Android Auto`, opt-in, `5.29.0.0`). Adds a
+  persistent gold star button to Waze's Android Auto map action strip in both free-drive and active
+  turn-by-turn navigation. A single tap captures the live road-matched GPS position, reverse-geocodes
+  the street address off the UI thread, saves it straight into Waze Saved Places (Favorites), and
+  confirms with an Android Auto `CarToast` — no dialogs or typing while driving.
+- **Configurable options:** `prefix` (default `"★ "`, prepended to saved spot names) and `whenFull`
+  (`replace_search` [default], `replace_zoom`, or `skip` when Waze already uses all 4 Android Auto
+  map action slots).
+- 40 patches in the bundle (39 selectable on `5.29.0.0`, 38 on `5.28.4.900`).
+
 ## [0.30.74] (2026-12-06)
 
 **5.29.0.0 is a normal target now, and the audio rows stopped being twins.**
