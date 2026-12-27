@@ -1386,6 +1386,54 @@
       ]
     },
     {
+      "name": "RukhOS Car DJ queue bridge",
+      "description": "Allows RukhOS to append YouTube Music tracks directly to the live playback queue via local IPC.",
+      "default": true,
+      "category": null,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.google.android.apps.youtube.music",
+          "name": "YouTube Music",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FF0000",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "9.35.54",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": [
+        {
+          "key": "allowedPackage",
+          "title": "Allowed companion package",
+          "description": "Package name authorized via Android 14+ sender identity verification.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "me.rukh.corollalink",
+          "values": null
+        },
+        {
+          "key": "bridgeToken",
+          "title": "Optional bridge token",
+          "description": "Optional shared secret accepted in the Intent 'token' extra (useful for ADB testing or older Android).",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "",
+          "values": null
+        }
+      ]
+    },
+    {
       "name": "Save current spot on Android Auto",
       "description": "Adds a one-tap star button on the Android Auto map to bookmark your current location and street address straight into Waze Saved Places while driving.",
       "default": false,

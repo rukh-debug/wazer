@@ -2,10 +2,10 @@ group = "io.github.forsigh.waze"
 
 patches {
     about {
-        name = "Wazer"
-        description = "Morphe patches for Waze (fork of Forsigh/waze-patches)."
+        name = "Rukh Morphe Patches"
+        description = "Morphe patches for Waze and YouTube Music."
         source = "https://github.com/rukh-debug/wazer.git"
-        author = "rukh-debug (upstream: Forsigh)"
+        author = "rukh-debug (Waze upstream: Forsigh)"
         contact = "na"
         website = "https://github.com/rukh-debug/wazer"
         license = "GPLv3"
